@@ -1,0 +1,13 @@
+* { box-sizing: border-box; }
+
+:root {
+  font-family: Inter, system-ui, sans-serif;
+  color: #251b38;
+  background: #faf8ff;
+  font-synthesis: none;
+}
+
+body { margin: 0; }
+button, input, select { font: inherit; }
+button { cursor: pointer; }
+#root { min-height: 100vh; }
